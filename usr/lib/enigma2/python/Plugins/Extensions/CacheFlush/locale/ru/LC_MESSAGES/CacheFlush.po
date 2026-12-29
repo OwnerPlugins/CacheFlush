@@ -48,7 +48,7 @@ msgid "Cancel"
 msgstr "Выход"
 
 #, fuzzy
-msgid "Clean \\\\\\\\"
+msgid "Clean "
 msgstr "Очистить"
 
 msgid "Clear Now"
