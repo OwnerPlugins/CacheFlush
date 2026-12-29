@@ -2,7 +2,7 @@
 
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-2.2-blue.svg" alt="Version">
+  <img src="https://img.shields.io/badge/Version-2.3-blue.svg" alt="Version">
 
   <a href="https://www.enigma2.net">
     <img src="https://img.shields.io/badge/Enigma2-Plugin-ff6600.svg" alt="Enigma2 Plugin">

@@ -7,7 +7,7 @@ from Tools.Directories import resolveFilename, SCOPE_PLUGINS
 import gettext
 import os
 
-__version__ = "2.2"
+__version__ = "2.3"
 
 PluginLanguageDomain = 'CacheFlush'
 PluginLanguagePath = 'Extensions/CacheFlush/locale'

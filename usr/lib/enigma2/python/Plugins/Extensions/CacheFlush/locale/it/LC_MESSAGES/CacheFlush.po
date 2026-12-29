@@ -45,10 +45,10 @@ msgid "CacheFlush Status"
 msgstr "CacheFlush Status"
 
 msgid "Cancel"
-msgstr "Cancella"
+msgstr "Annulla"
 
 #, fuzzy
-msgid "Clean \\\\\\\\"
+msgid "Clean "
 msgstr "Pulisci ora"
 
 msgid "Clear Now"
